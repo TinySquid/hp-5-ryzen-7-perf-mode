@@ -1,0 +1,9 @@
+#!/bin/bash
+ryzenadj \
+  --stapm-limit=35000 \
+  --fast-limit=35000 \
+  --slow-limit=35000 \
+  --apu-skin-temp=65 \
+  --dgpu-skin-temp=65 \
+  --tctl-temp=95 \
+  --max-performance
